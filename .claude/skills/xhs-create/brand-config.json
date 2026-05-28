@@ -1,0 +1,27 @@
+{
+  "brand": "蓝师傅",
+  "slogan": "上门服务，就找蓝师傅",
+  "hotline": "400-83-96123",
+  "website": "WWW.LANSHIFU.COM",
+  "colors": {
+    "bgStart": "#1e40af",
+    "bgMid": "#1a56db",
+    "bgEnd": "#1d4ed8",
+    "primary": "#ffffff",
+    "accent": "#ef4444",
+    "dim": "rgba(255,255,255,0.65)",
+    "muted": "rgba(255,255,255,0.45)",
+    "faint": "rgba(255,255,255,0.25)",
+    "cardBg": "rgba(255,255,255,0.08)",
+    "cardBorder": "rgba(255,255,255,0.12)",
+    "ringColor": "rgba(255,255,255,0.06)"
+  },
+  "fonts": {
+    "bold": "STHeiti Medium, -apple-system, sans-serif",
+    "regular": "STHeiti Light, -apple-system, sans-serif"
+  },
+  "canvas": {
+    "width": 1080,
+    "height": 1440
+  }
+}

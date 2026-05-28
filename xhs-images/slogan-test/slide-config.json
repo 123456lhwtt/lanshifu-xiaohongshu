@@ -1,0 +1,50 @@
+{
+  "topic": "slogan-story",
+  "outputDir": "/Users/wtt/Documents/蓝师傅-小红书-蓝v号/xhs-images/slogan-test",
+  "slides": [
+    {
+      "type": "cover",
+      "filename": "cover",
+      "tag": "蓝师傅 · 品牌故事",
+      "title": "上门服务，\n就找蓝师傅",
+      "subtitle": "一句话，{3000万}人",
+      "hint": "滑动了解品牌故事 →"
+    },
+    {
+      "type": "split",
+      "filename": "name-origin",
+      "title": "为什么叫「蓝师傅」？",
+      "left": { "big": "蓝", "label": "取自「蓝领」——我们服务的对象" },
+      "right": { "big": "师傅", "label": "是尊重与认可，每一双手都值得被看见" },
+      "footer": "从名字开始，就想好了要为谁服务"
+    },
+    {
+      "type": "cards",
+      "filename": "platform",
+      "title": "蓝师傅是什么？",
+      "tag": "全场景一站式智慧生活服务平台",
+      "services": ["上门维修", "上门安装", "旧改翻新", "家政保洁", "便民服务"],
+      "cols": 3,
+      "stat": "300+服务类目，覆盖社区生活全场景",
+      "sub": "C端一键预约  ·  B端创业就业"
+    },
+    {
+      "type": "bigNumber",
+      "filename": "vision",
+      "number": "3000万",
+      "bigText": "体面创收",
+      "lines": [
+        "打造中国3000万蓝领师傅创业就业平台",
+        "科技赋能平台  ·  品牌赋能个体  ·  数字赋能发展",
+        "让技能人才体面创收，让中国家庭享受标准服务"
+      ]
+    },
+    {
+      "type": "ending",
+      "filename": "ending",
+      "slogan": "上门服务，\n就找蓝师傅",
+      "cta": "关注我们，了解更多品牌故事",
+      "sub": "私信了解你所在城市的合作详情"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:ncnhgvfq4fhi.feishu.cn)",
+      "WebSearch",
+      "Bash(echo \"exit: $?\")",
+      "Bash(npx @larksuite/cli@latest install)",
+      "Bash(npm install *)",
+      "Bash(larksuite --help)",
+      "Bash(lark --help)",
+      "Bash(npx @larksuite/cli --help)",
+      "Bash(lark-cli wiki *)",
+      "Bash(lark-cli docs *)",
+      "Bash(lark-cli auth *)",
+      "Bash(lark-cli config *)",
+      "Bash(lark-cli doctor *)",
+      "Bash(mkdir -p ~/.baoyu-skills/baoyu-xhs-images)",
+      "Bash(grep -n 'dashscope\\\\|DASHSCOPE\\\\|alibaba\\\\|ALIBABA' __TRACKED_VAR__/.claude/skills/jimliu-baoyu-skills-baoyu-image-gen/scripts/main.ts)",
+      "Bash(pip3 list *)",
+      "Bash(fc-list :lang=zh)",
+      "Read(//System/Library/Fonts/**)",
+      "Bash(ls /System/Library/Fonts/ 2>/dev/null | grep -i \"ping\\\\|hei\\\\|chinese\\\\|ming\\\\|song\\\\|hiragino\\\\|noto.*cjk\" | head -10; echo \"---\"; ls /Library/Fonts/ 2>/dev/null | grep -i \"ping\\\\|hei\\\\|chinese\\\\|ming\\\\|song\\\\|hiragino\\\\|noto\" | head -10; echo \"---\"; find /System/Library/Fonts -name \"*Ping*\" -o -name \"*Hei*\" -o -name \"*Song*\" -o -name \"*Ming*\" 2>/dev/null | head -10)",
+      "Read(//Library/Fonts/**)",
+      "Bash(python3 xhs-images/slogan-story/generate_images.py)",
+      "Bash(open \"/Users/wtt/Documents/蓝师傅-小红书-蓝v号/xhs-images/slogan-story/01-cover-slogan-story.png\")",
+      "Bash(open \"/Users/wtt/Documents/蓝师傅-小红书-蓝v号/xhs-images/slogan-story/02-name-origin-slogan-story.png\")",
+      "Bash(open \"/Users/wtt/Documents/蓝师傅-小红书-蓝v号/xhs-images/slogan-story/03-platform-intro-slogan-story.png\")",
+      "Bash(open \"/Users/wtt/Documents/蓝师傅-小红书-蓝v号/xhs-images/slogan-story/04-vision-mission-slogan-story.png\")",
+      "Bash(open \"/Users/wtt/Documents/蓝师傅-小红书-蓝v号/xhs-images/slogan-story/05-ending-cta-slogan-story.png\")",
+      "Bash(npx playwright *)",
+      "Bash(node screenshot.js)",
+      "Bash(npm list *)",
+      "Bash(find /Users/wtt/.local -name \"playwright\" -type d -maxdepth 4 2>/dev/null; echo \"---\"; npx playwright --version 2>&1)",
+      "Read(//Users/wtt/.local/**)",
+      "Bash(npm init *)",
+      "Bash(open \"/Users/wtt/Documents/蓝师傅-小红书-蓝v号/xhs-images/slogan-story/\"*.png)",
+      "Read(//Users/wtt/.claude/skills/**)",
+      "Read(//Users/wtt/.claude/plugins/**)"
+    ],
+    "additionalDirectories": [
+      "/Users/wtt/.baoyu-skills"
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+# API Keys & Secrets
+.env
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# Cache
+.feishu_token_cache
+__pycache__/
+*.pyc
+
+# OS
+.DS_Store
+
+# Generated HTML (keep source only)
+*generated.html
+
+# IDE
+.vscode/
+.idea/
